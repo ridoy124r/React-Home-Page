@@ -1,6 +1,8 @@
 import React from "react";
-import HomPage from "./components/Navbar";
+
 import Navbar from "./components/Navbar";
+
+import HeroSection from "./components/Hero";
 
 function App() {
   return (
@@ -8,6 +10,7 @@ function App() {
    
        
    <Navbar/>
+   <HeroSection/>
 
     </div>
   );
